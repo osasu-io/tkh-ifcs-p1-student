@@ -1,0 +1,14 @@
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:91:61:d0 brd ff:ff:ff:ff:ff:ff
+    inet 10.0.2.15/24 metric 100 brd 10.0.2.255 scope global dynamic enp0s3
+       valid_lft 84510sec preferred_lft 84510sec
+    inet6 fd17:625c:f037:2:a00:27ff:fe91:61d0/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 86211sec preferred_lft 14211sec
+    inet6 fe80::a00:27ff:fe91:61d0/64 scope link 
+       valid_lft forever preferred_lft forever
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+8.8.8.8 via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+10.0.0.241 via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100 
+10.0.2.2 dev enp0s3 proto dhcp scope link src 10.0.2.15 metric 100 
+68.237.161.12 via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
